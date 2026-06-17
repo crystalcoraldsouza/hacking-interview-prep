@@ -1,2 +1,2 @@
 # hacking-interview-prep
-This ones for me to revise concepts, might help anyone else too!
+This one is for me to revise concepts, might help anyone else too!
